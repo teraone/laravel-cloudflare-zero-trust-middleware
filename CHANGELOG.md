@@ -2,6 +2,15 @@
 
 All notable changes to `laravel-cloudflare-zero-trust-middleware` will be documented in this file.
 
+## 1.4.1 - 2026-12-07
+
+### What's Changed
+
+* Bump actions/checkout from 6 to 7 by @dependabot[bot] in https://github.com/teraone/laravel-cloudflare-zero-trust-middleware/pull/31
+* v1.4.1 by @pk-informatics in https://github.com/teraone/laravel-cloudflare-zero-trust-middleware/pull/32
+
+**Full Changelog**: https://github.com/teraone/laravel-cloudflare-zero-trust-middleware/compare/1.4.0...1.4.1
+
 ## Laravel 13 Support - 2026-09-10
 
 TL;DR;
